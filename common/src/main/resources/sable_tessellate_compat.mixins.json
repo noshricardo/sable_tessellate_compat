@@ -1,0 +1,18 @@
+{
+  "required": true,
+  "package": "com.noshricardo.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "GenerationChunkHolderMixin",
+    "LevelAcceleratorMixin",
+    "RapierPhysicsPipelineMixin",
+    "ServerChunkCacheInvoker",
+    "SubLevelPhysicsSystemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
