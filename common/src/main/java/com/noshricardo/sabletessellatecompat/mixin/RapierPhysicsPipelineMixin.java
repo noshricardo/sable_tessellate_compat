@@ -1,4 +1,4 @@
-package com.noshricardo.mixin;
+package com.noshricardo.sabletessellatecompat.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
@@ -19,7 +19,7 @@ public class RapierPhysicsPipelineMixin {
     @WrapOperation(method = "handleBlockChange",
             at = @At(value = "INVOKE",
                     target = "Lnet/minecraft/server/level/ServerLevel;getBlockState(Lnet/minecraft/core/BlockPos;)Lnet/minecraft/world/level/block/state/BlockState;"))
-    private BlockState sabletessfix$useAccelerator(final ServerLevel instance, final BlockPos pos,
+    private BlockState sabletessellatecompat$useAccelerator(final ServerLevel instance, final BlockPos pos,
                                                    final Operation<BlockState> original) {
         return this.accelerator.getBlockState(pos);
     }

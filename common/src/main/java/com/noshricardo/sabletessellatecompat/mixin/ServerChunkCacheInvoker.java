@@ -1,4 +1,4 @@
-package com.noshricardo.mixin;
+package com.noshricardo.sabletessellatecompat.mixin;
 
 import net.minecraft.server.level.ChunkHolder;
 import net.minecraft.server.level.ServerChunkCache;

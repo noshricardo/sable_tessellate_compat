@@ -1,4 +1,4 @@
-package com.noshricardo.mixin;
+package com.noshricardo.sabletessellatecompat.mixin;
 
 import com.llamalad7.mixinextras.injector.wrapmethod.WrapMethod;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;

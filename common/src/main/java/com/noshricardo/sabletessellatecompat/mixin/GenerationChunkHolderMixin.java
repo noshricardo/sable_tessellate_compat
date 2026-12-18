@@ -1,4 +1,4 @@
-package com.noshricardo.mixin;
+package com.noshricardo.sabletessellatecompat.mixin;
 
 import dev.ryanhcode.sable.sublevel.plot.PlotChunkHolder;
 import net.minecraft.server.level.GenerationChunkHolder;

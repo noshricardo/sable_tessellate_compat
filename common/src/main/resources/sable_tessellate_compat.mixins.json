@@ -1,11 +1,12 @@
 {
   "required": true,
-  "package": "com.noshricardo.mixin",
+  "package": "com.noshricardo.sabletessellatecompat.mixin",
   "compatibilityLevel": "JAVA_21",
   "minVersion": "0.8",
   "client": [
   ],
   "mixins": [
+    "ChunkMapMixin",
     "GenerationChunkHolderMixin",
     "LevelAcceleratorMixin",
     "RapierPhysicsPipelineMixin",
